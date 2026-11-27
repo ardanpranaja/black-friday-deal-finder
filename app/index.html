@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — Black Friday Deal Finder 2026</title>
+<meta name="description" content="37 real Black Friday and Cyber Monday deals, each price-checked on 27 November 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <span class="brand-name">DealBeacon</span>
+    </a>
+    <p class="masthead-tag">Black Friday &amp; Cyber Monday 2026 · prices checked 27 Nov 2026</p>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Real deals. Checked today. No inflated “was” prices.</h1>
+  <p class="hero-sub">Every deal below was found and price-checked by our agent on Black Friday itself,
+    at the store named on the card, and carries an honest verdict: a true new low, a strong
+    cut, or just a routine sale. Prices change fast — always confirm at checkout.</p>
+  <dl class="stats" id="stats">
+    <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+    <div><dt>Stores</dt><dd id="stat-stores">–</dd></div>
+    <div><dt>Deepest cut</dt><dd id="stat-max">–</dd></div>
+    <div><dt>Total savings</dt><dd id="stat-savings">–</dd></div>
+  </dl>
+</section>
+
+<section class="controls" aria-label="Find a deal">
+  <label class="search-wrap">
+    <span class="visually-hidden">Search deals</span>
+    <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+  </label>
+  <div class="control-row">
+    <label>Category
+      <select id="category">
+        <option value="">All categories</option>
+      </select>
+    </label>
+    <label>Store
+      <select id="store">
+        <option value="">All stores</option>
+      </select>
+    </label>
+    <label>Min. discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="60">60% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+    <label class="check">
+      <input id="newlows" type="checkbox"> New lows only
+    </label>
+  </div>
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+</section>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="foot">
+  <p><strong>How these deals were checked.</strong> On 27 November 2026 our agent read each
+  price at the store named on its card, or in a deals source that names that store; the source
+  is printed on every card and on every deal page, with the time it was read. A deal's
+  “was” price is the store's list price or the 90-day average where the source says so.
+  Discounts are computed from the two prices, so they always add up.</p>
+  <p>DealBeacon is an independent finder. It is not affiliated with Amazon, Best Buy, Walmart,
+  Target, Newegg, Macy's or any brand shown. Store links open the store's own site.</p>
+  <p class="foot-note">All 37 deals checked 27 Nov 2026 · Black Friday 27 Nov – Cyber Monday 30 Nov 2026</p>
+</footer>
+</body>
+</html>
